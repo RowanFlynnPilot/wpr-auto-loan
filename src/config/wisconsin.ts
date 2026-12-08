@@ -14,9 +14,9 @@ export const WISCONSIN = {
 // city/highway blend on the feed's own mpg numbers; an electric's figure is
 // MPGe, converted at 33.7 kWh per gallon (src/lib/fuel.ts).
 export const FUEL = {
-  gasPrice: 3.37,       // $/gal regular, Wausau metro average — GasBuddy via WPR's gas-prices tracker
-  dieselPrice: 5.51,    // $/gal diesel, same source and date
-  gasAsOf: 'Dec 1 2026',  // pump price date; feed/refresh_gas.py rewrites all three
+  gasPrice: 3.21,       // $/gal regular, Wausau metro average — GasBuddy via WPR's gas-prices tracker
+  dieselPrice: 5.30,    // $/gal diesel, same source and date
+  gasAsOf: 'Dec 8 2026',  // pump price date; feed/refresh_gas.py rewrites all three
   kwhPrice: 0.1906,     // $/kWh, Wisconsin residential average — EIA Electric Power Monthly, table 5.6.A
   kwhAsOf: 'July 2026',   // the month that table reports; update by hand with the table
   milesPerMonth: 1100, // ~13,200 mi/yr, FHWA average annual miles per driver
